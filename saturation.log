@@ -1,0 +1,7 @@
+m=1: dim R_m=56 (42 bigraded pieces, max 3), dim (Phi R)_m=28 [2s]
+m=2: dim R_m=429 (143 bigraded pieces, max 9), dim (Phi R)_m=254 [2s]
+m=3: dim R_m=1734 (304 bigraded pieces, max 19), dim (Phi R)_m=1132 [2s]
+R_C, degree m=1: 42 weights checked, 79 candidate monomials, total extra = 0 [2s]
+Phi*R_C, degree m=1: 42 weights checked, 79 candidate monomials, total extra = 0 [3s]
+R_C, degree m=2: 143 weights checked, 652 candidate monomials, total extra = 0 [6s]
+Phi*R_C, degree m=2: 143 weights checked, 652 candidate monomials, total extra = 0 [7s]

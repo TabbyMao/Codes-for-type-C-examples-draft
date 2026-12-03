@@ -1,0 +1,26 @@
+// ** Could not find dynamic library: p_Procs_FieldIndep.so (path )
+// ** Singular will work properly, but much slower.
+// ** See the INSTALL section in the Singular manual for details.
+prime ideal of Sing(X) near p'_23:
+z1^2-3*z3,
+z4-1/2*z5,
+z1*z3-9*z6,
+z1*z2-3/2*z5,
+z7-1/2*z8,
+z1*z5-3*z8,
+z3^2-3*z1*z6,
+z2*z3-1/2*z1*z5,
+z2*z6-1/6*z1*z8,
+z3*z5-z1*z8,
+z5*z6-1/3*z3*z8,
+z5^2-2*z2*z8
+r := (9 z6 - z1 z3)/(2 (z1^2 - 3 z3)) satisfies the cubic (integral):
+1
+dim of the locus where r is not regular, V(B : r):
+2
+its components (dims):
+2
+equal to Sing(X):
+1
+Sing cap (2,3)-stratum, dim:
+1

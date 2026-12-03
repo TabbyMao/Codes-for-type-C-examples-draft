@@ -1,0 +1,4 @@
+chart coordinates [2, 3/4, 1, -1/4, 1, 0, -5/4, -1] q values [0, 0, 0, 0, 0, 0, 0, 0, 0] phi_1 -1/2 Phi nonzero 28 jac rank 3
+surface coordinates [3, 2, 3, 2, 4, 1, 2, 4] q values [0, 0, 0, 0, 0, 0, 0, 0, 0] phi_1 0 Phi nonzero 0 jac rank 0
+vertex coordinates [0, 0, 0, 0, 0, 0, 0, 0] q values [0, 0, 0, 0, 0, 0, 0, 0, 0] phi_1 0 Phi nonzero 0 jac rank 0
+HF non-singular point [0, 0, -3, 0, 0, 2, 0, 0] q = [0, 0, 0, 0, 0, 0, 0, 0, 0] jac rank 3 all Phi zero True

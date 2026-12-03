@@ -1,0 +1,7 @@
+python dunkl.py 3 1/2 0
+H_(kappa,d)(B_3) with kappa=1/2, d=0
+relation check (n, tau=first bipartitions): True
+character table orthogonality: OK ( 10 irreps )
+ ((3,),()) h=-3/2: inf-nonint dims=None
+ ((),(3,)) h=-3/2: inf-nonint dims=None
+Exit 0

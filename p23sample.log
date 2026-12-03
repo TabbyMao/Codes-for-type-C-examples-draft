@@ -1,0 +1,12 @@
+P_I= -2*al1*al2*al3 + al2*beta  sample= -4
+z1 (3*al1**2*al3 - gam)/(2*al1*al3 - beta) 2
+z2 al3/(al2*(2*al1*al3 - beta)) 3/4
+z3 al1*(3*al1*beta - 2*gam)/(2*al1*al3 - beta) 1
+z4 (al1*al3 - al2**2)/(al2*(2*al1*al3 - beta)) -1/4
+z5 beta/(al2*(2*al1*al3 - beta)) 1
+z6 -al1**2*(al1**2*al3 - 2*al1*beta + gam)/(2*al1*al3 - beta) 0
+z7 al1*(al1*al3 - 2*al2**2)/(al2*(2*al1*al3 - beta)) -5/4
+z8 -al1*(2*al2**2 - beta)/(al2*(2*al1*al3 - beta)) -1
+r= -1 cub= 0 cubic= T*(T + 1)**2
+first Phi -1/2
+T3= -3/2 -3/2 1 first relation 0

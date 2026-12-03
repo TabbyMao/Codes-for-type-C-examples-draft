@@ -1,0 +1,10 @@
+Base dimensions, degrees 0 through 11: [1, 5, 15, 20, 20, 20, 20, 20, 15, 5, 1, 0]
+Class-size weighted traces, fixed dimensions 0 through 5: [-330, -962, -380, 820, 710, 142]
+m=0: 0 levels, dimension 0
+m=1: 16 levels, dimension 28
+m=2: 31 levels, dimension 254
+m=3: 46 levels, dimension 1132
+m=4: 61 levels, dimension 3542
+m=5: 76 levels, dimension 8932
+m=6: 91 levels, dimension 19460
+All 321 graded dimensions agree with the source appendix.

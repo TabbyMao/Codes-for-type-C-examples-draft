@@ -1,0 +1,9 @@
+python trinh_test.py 2
+=== Sp_4, nu=1/2 === (sum dim*Deg = [G:B] check passed)
+ chi=((2,), ())             Deg(q)=1                                      Deg(-1)=   1 observed coeff=   1
+ chi=((1, 1), ())           Deg(q)=q*(q**2 + 1)/2                         Deg(-1)=  -1 observed coeff=  -1
+ chi=((1,), (1,))           Deg(q)=q*(q + 1)**2/2                         Deg(-1)=   0 observed coeff=   0
+ chi=((), (2,))             Deg(q)=q*(q**2 + 1)/2                         Deg(-1)=  -1 observed coeff=  -1
+ chi=((), (1, 1))           Deg(q)=q**4                                   Deg(-1)=   1 observed coeff=   1
+ IDENTITY HOLDS
+Exit 0

@@ -1,0 +1,5 @@
+n=3 tau=((3,), ()): (predicted, computed, finite&nonneg) {1: (34, 34, True), 2: (116, 116, True), 3: (276, 276, True), 4: (540, 540, True), 5: (934, 934, True)} -> ALL MATCH [0s]
+n=3 tau=((), (3,)): (predicted, computed, finite&nonneg) {1: (1, 1, True), 2: (4, 4, True), 3: (10, 10, True), 4: (20, 20, True), 5: (35, 35, True)} -> ALL MATCH [0s]
+n=4 tau=((), (4,)): (predicted, computed, finite&nonneg) {1: (7, 7, True), 2: (42, 42, True), 3: (140, 140, True), 4: (350, 350, True), 5: (735, 735, True)} -> ALL MATCH [0s]
+n=4 tau=((2, 2), ()): (predicted, computed, finite&nonneg) {1: (1, 1, True), 2: (6, 6, True)} -> ALL MATCH [0s]
+n=4 tau=((4,), ()): (predicted, computed, finite&nonneg) {1: (169, 169, True), 2: (864, 864, True)} -> ALL MATCH [1s]

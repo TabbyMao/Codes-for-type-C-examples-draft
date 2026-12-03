@@ -1,0 +1,12 @@
+(1) HS(Ntilde/N) * (1-t^5)(1-t^6) = t**5  -> rank on S at generic point: 1
+ far ratio ((2, 1), (0, 5), (0, 7)) (label (2, 13)): 5938 spanning products, rank 308; n2*g_F in (U)N: True [2s]
+ far ratio ((1, 2), (1, 4), (0, 7)) (label (2, 13)): 5938 spanning products, rank 308; n2*g_F in (U)N: True [4s]
+ far ratio ((1, 2), (0, 5), (1, 6)) (label (2, 13)): 5938 spanning products, rank 308; n2*g_F in (U)N: True [5s]
+ far ratio ((1, 2), (0, 5), (0, 7)) (label (1, 14)): 8329 spanning products, rank 372; n2*g_F in (U)N: True [8s]
+ far ratio ((0, 3), (2, 3), (0, 7)) (label (2, 13)): 5938 spanning products, rank 308; n2*g_F in (U)N: True [9s]
+ far ratio ((0, 3), (1, 4), (1, 6)) (label (2, 13)): 5938 spanning products, rank 308; n2*g_F in (U)N: True [11s]
+ far ratio ((0, 3), (1, 4), (0, 7)) (label (1, 14)): 8329 spanning products, rank 372; n2*g_F in (U)N: True [13s]
+ far ratio ((0, 3), (0, 5), (2, 5)) (label (2, 13)): 5938 spanning products, rank 308; n2*g_F in (U)N: True [15s]
+ far ratio ((0, 3), (0, 5), (1, 6)) (label (1, 14)): 8329 spanning products, rank 372; n2*g_F in (U)N: True [17s]
+ far ratio ((0, 3), (0, 5), (0, 7)) (label (0, 15)): 11471 spanning products, rank 380; n2*g_F in (U)N: False [20s]
+(2) all far generators integral over N (B' contained in Ntilde): False

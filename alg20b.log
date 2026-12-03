@@ -1,0 +1,13 @@
+python dunkl.py 3 1/2 1/2
+H_(kappa,d)(B_3) with kappa=1/2, d=1/2
+relation check (n, tau=first bipartitions): True
+character table orthogonality: OK ( 10 irreps )
+ ((3,),()) h=-3: fd dims=[1, 3, 6, 6, 6, 3, 1, 0] total=26
+ W-decomposition (all degrees): {((3,), ()): 4, ((2, 1), ()): 2, ((2,), (1,)): 3, ((1, 1), (1,)): 1, ((1,), (2,)): 2}
+ graded: [{((3,), ()): 1}, {((2,), (1,)): 1}, {((3,), ()): 1, ((2, 1), ()): 1, ((1,), (2,)): 1}, {((2,), (1,)): 1, ((1, 1), (1,)): 1}, {((3,), ()): 1, ((2, 1), ()): 1, ((1,), (2,)): 1}, {((2,), (1,)): 1}, {((3,), ()): 1}]
+ ((2, 1),()) h=0: inf dims=[2, 6]
+ ((2,),(1,)) h=0: inf dims=[3, 6]
+ ((),(3,)) h=0: fd dims=[1, 0] total=1
+ W-decomposition (all degrees): {((), (3,)): 1}
+ graded: [{((), (3,)): 1}]
+Exit 0

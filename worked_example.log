@@ -1,0 +1,21 @@
+Part II  |  Sp4, slope 1/2, coefficients (1,2), p=7
+r=0, jumps=(-2, 0): twists=[0, 2, 2, 0], traces={(0, 0): 1, (1, 1): -1}
+r=0, jumps=(0, 0): twists=[1, 1, 1, 1], traces={(0, 0): 1, (1, 1): 0}
+r=1, jumps=(-1, 0): twists=[8, 8, 8, 8], traces={(0, 0): 8, (1, 1): 0}
+r=2, jumps=(-1, -1): twists=[1, 1, 1, 1], traces={(0, 0): 1, (1, 1): 0}
+r=2, jumps=(-1, 1): twists=[0, 2, 2, 0], traces={(0, 0): 1, (1, 1): -1}
+Dunkl quotient: fd [1, 2, 1, 0]
+Divided differences on x1^3 x2: [((1, 2), 1), ((2, 1), 1)] [((1, 2), -1), ((2, 1), 1)]
+
+Part III  |  B5, chi5, M=1, c=3/2
+Bound for full module: 40 | Spherical ranks (polynomial degree, rank): [(5, 1), (7, 1), (9, 2), (11, 2), (13, 2), (15, 2), (17, 2), (19, 2), (21, 2), (23, 2), (25, 2), (27, 2), (29, 2), (31, 2), (33, 1), (35, 1)]
+
+Quot chart  |  (alpha1, alpha2, alpha3, beta, gamma) = (1,2,3,4,5)
+x^3 y^0 -> [0, 1, 0, 0, 0]
+x^2 y^1 -> [0, 1, 2, 3, 0]
+x^1 y^2 -> [0, 1, 4, 4, 0]
+x^0 y^3 -> [0, 1, 6, 5, 0]
+x^5 y^0 -> [0, 0, 1, 0, 0]
+x^7 y^0 -> [0, 0, 0, 1, 0]
+Chart denominators P23 and P221: -4 -3
+One-cubic minor, its ratios on the two charts: 1 -1/4 -1/3

@@ -1,0 +1,43 @@
+python trinh_test.py 4
+=== Sp_4, nu=1/2 === (sum dim*Deg = [G:B] check passed)
+ chi=((2,), ())             Deg(q)=1                                      Deg(-1)=   1 observed coeff=   1
+ chi=((1, 1), ())           Deg(q)=q*(q**2 + 1)/2                         Deg(-1)=  -1 observed coeff=  -1
+ chi=((1,), (1,))           Deg(q)=q*(q + 1)**2/2                         Deg(-1)=   0 observed coeff=   0
+ chi=((), (2,))             Deg(q)=q*(q**2 + 1)/2                         Deg(-1)=  -1 observed coeff=  -1
+ chi=((), (1, 1))           Deg(q)=q**4                                   Deg(-1)=   1 observed coeff=   1
+ IDENTITY HOLDS
+=== Sp_6, nu=1/2 === (sum dim*Deg = [G:B] check passed)
+ chi=((3,), ())             Deg(q)=1                                      Deg(-1)=   1 observed coeff=   1
+ chi=((2, 1), ())           Deg(q)=q*(q + 1)**2*(q**2 - q + 1)/2          Deg(-1)=   0 observed coeff=   0
+ chi=((1, 1, 1), ())        Deg(q)=q**4*(q**2 + 1)*(q**2 - q + 1)/2       Deg(-1)=   3 observed coeff=   3
+ chi=((2,), (1,))           Deg(q)=q*(q**2 + 1)*(q**2 + q + 1)/2          Deg(-1)=  -1 observed coeff=  -1
+ chi=((1, 1), (1,))         Deg(q)=q**3*(q**2 - q + 1)*(q**2 + q + 1)     Deg(-1)=  -3 observed coeff=  -3
+ chi=((1,), (2,))           Deg(q)=q**2*(q**2 - q + 1)*(q**2 + q + 1)     Deg(-1)=   3 observed coeff=   3
+ chi=((1,), (1, 1))         Deg(q)=q**4*(q**2 + 1)*(q**2 + q + 1)/2       Deg(-1)=   1 observed coeff=   1
+ chi=((), (3,))             Deg(q)=q*(q**2 + 1)*(q**2 - q + 1)/2          Deg(-1)=  -3 observed coeff=  -3
+ chi=((), (2, 1))           Deg(q)=q**4*(q + 1)**2*(q**2 - q + 1)/2       Deg(-1)=   0 observed coeff=   0
+ chi=((), (1, 1, 1))        Deg(q)=q**9                                   Deg(-1)=  -1 observed coeff=  -1
+ IDENTITY HOLDS
+=== Sp_8, nu=1/2 === (sum dim*Deg = [G:B] check passed)
+ chi=((4,), ())             Deg(q)=1                                      Deg(-1)=   1 observed coeff=   1
+ chi=((3, 1), ())           Deg(q)=q*(q**4 + 1)*(q**2 + q + 1)/2          Deg(-1)=  -1 observed coeff=  -1
+ chi=((2, 2), ())           Deg(q)=q**2*(q**2 + 1)*(q**4 + 1)*(q**2 - q + 1)/2 Deg(-1)=   6 observed coeff=   6
+ chi=((2, 1, 1), ())        Deg(q)=q**4*(q**4 + 1)*(q**2 - q + 1)*(q**2 + q + 1)/2 Deg(-1)=   3 observed coeff=   3
+ chi=((1, 1, 1, 1), ())     Deg(q)=q**9*(q**4 + 1)*(q**2 - q + 1)/2       Deg(-1)=  -3 observed coeff=  -3
+ chi=((3,), (1,))           Deg(q)=q*(q + 1)**2*(q**2 + 1)*(q**2 - q + 1)/2 Deg(-1)=   0 observed coeff=   0
+ chi=((2, 1), (1,))         Deg(q)=q**3*(q**2 + 1)**2*(q**4 + 1)          Deg(-1)=  -8 observed coeff=  -8
+ chi=((1, 1, 1), (1,))      Deg(q)=q**6*(q + 1)**2*(q**4 + 1)*(q**2 - q + 1)/2 Deg(-1)=   0 observed coeff=   0
+ chi=((2,), (2,))           Deg(q)=q**2*(q**2 + 1)*(q**4 + 1)*(q**2 + q + 1)/2 Deg(-1)=   2 observed coeff=   2
+ chi=((2,), (1, 1))         Deg(q)=q**4*(q**2 + 1)**2*(q**2 - q + 1)*(q**2 + q + 1)/2 Deg(-1)=   6 observed coeff=   6
+ chi=((1, 1), (2,))         Deg(q)=q**4*(q**4 + 1)*(q**2 - q + 1)*(q**2 + q + 1) Deg(-1)=   6 observed coeff=   6
+ chi=((1, 1), (1, 1))       Deg(q)=q**6*(q**2 + 1)*(q**4 + 1)*(q**2 + q + 1)/2 Deg(-1)=   2 observed coeff=   2
+ chi=((1,), (3,))           Deg(q)=q**2*(q + 1)**2*(q**4 + 1)*(q**2 - q + 1)/2 Deg(-1)=   0 observed coeff=   0
+ chi=((1,), (2, 1))         Deg(q)=q**5*(q**2 + 1)**2*(q**4 + 1)          Deg(-1)=  -8 observed coeff=  -8
+ chi=((1,), (1, 1, 1))      Deg(q)=q**9*(q + 1)**2*(q**2 + 1)*(q**2 - q + 1)/2 Deg(-1)=   0 observed coeff=   0
+ chi=((), (4,))             Deg(q)=q*(q**4 + 1)*(q**2 - q + 1)/2          Deg(-1)=  -3 observed coeff=  -3
+ chi=((), (3, 1))           Deg(q)=q**4*(q**4 + 1)*(q**2 - q + 1)*(q**2 + q + 1)/2 Deg(-1)=   3 observed coeff=   3
+ chi=((), (2, 2))           Deg(q)=q**6*(q**2 + 1)*(q**4 + 1)*(q**2 - q + 1)/2 Deg(-1)=   6 observed coeff=   6
+ chi=((), (2, 1, 1))        Deg(q)=q**9*(q**4 + 1)*(q**2 + q + 1)/2       Deg(-1)=  -1 observed coeff=  -1
+ chi=((), (1, 1, 1, 1))     Deg(q)=q**16                                  Deg(-1)=   1 observed coeff=   1
+ IDENTITY HOLDS
+Exit 0

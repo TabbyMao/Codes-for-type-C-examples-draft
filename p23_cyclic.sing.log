@@ -1,0 +1,33 @@
+// ** Could not find dynamic library: p_Procs_FieldIndep.so (path )
+// ** Singular will work properly, but much slower.
+// ** See the INSTALL section in the Singular manual for details.
+
+// 'normal' created a list, say nor, of two elements.
+// To see the list type
+      nor;
+
+// * nor[1] is a list of 1 ring(s).
+// To access the i-th ring nor[1][i], give it a name, say Ri, and type
+     def R1 = nor[1][1]; setring R1; norid; normap;
+// For the other rings type first (if R is the name of your base ring)
+     setring R;
+// and then continue as for R1.
+// Ri/norid is the affine algebra of the normalization of R/P_i where
+// P_i is the i-th component of a decomposition of the input ideal id
+// and normap the normalization map from R to Ri/norid.
+
+// * nor[2] is a list of 1 ideal(s). Let ci be the last generator
+// of the ideal nor[2][i]. Then the integral closure of R/P_i is
+// generated as R-submodule of the total ring of fractions by
+// 1/ci * nor[2][i].
+Ann(delta) = I_S (delta is an O_S-module):
+1
+Ann(delta) contained in I_S:
+1
+p'_23: Ann(class of T3) = I_S (=> delta = O_S * T3, free of rank 1):
+1
+normalization: number of independent linear parts of its relations, embedding dimension at the vertex:
+6
+5
+dimension of the fibre of the normalization over p'_23 (0 = single point, unibranch):
+0

@@ -1,0 +1,7 @@
+ weight (5, -1) (lambda 3): 0 products, rank(m^2)=0, 1 ratios, NEW generators: 1
+ weight (2, 0) (lambda 4): 0 products, rank(m^2)=0, 2 ratios, NEW generators: 1
+ weight (-1, 1) (lambda 5): 0 products, rank(m^2)=0, 2 ratios, NEW generators: 2
+ weight (-4, 2) (lambda 6): 0 products, rank(m^2)=0, 1 ratios, NEW generators: 1
+ weight (-2, 2) (lambda 10): 4 products, rank(m^2)=4, 4 ratios, NEW generators: 2
+ weight (-5, 3) (lambda 11): 2 products, rank(m^2)=2, 1 ratios, NEW generators: 1
+8 minimal generators: weights [(5, -1), (2, 0), (-1, 1), (-1, 1), (-4, 2), (-2, 2), (-2, 2), (-5, 3)] [251s]

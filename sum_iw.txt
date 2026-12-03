@@ -1,0 +1,8 @@
+python sum_iw.py
+triv: 296 Tate 258 H1(C) copies 14 K3 non-Tate 10
+j2 : 192 Tate 132 H1(C) copies 30
+j1 per character: 48  total: 776
+
+real	0m0.017s
+user	0m0.017s
+sys	0m0.000s

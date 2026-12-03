@@ -1,0 +1,16 @@
+python calibrated.py
+===== n=2 =====
+ type Z2=[(0, 0)] Z1=[]: 1 alcoves; Coxeter relations OK
+ raw s_i diagonal entries per alcove: {0: [1.0], 1: [-1.0], 2: [-1.0]}
+ normalised W_J-invariants (vertex types r=0..2): {0: np.int64(1), 1: np.int64(0), 2: np.int64(0)}
+ type Z2=[] Z1=[(1, 1)]: 1 alcoves; Coxeter relations OK
+ raw s_i diagonal entries per alcove: {0: [-1.0], 1: [-1.0], 2: [1.0]}
+ normalised W_J-invariants (vertex types r=0..2): {0: np.int64(0), 1: np.int64(0), 2: np.int64(1)}
+===== n=3 =====
+ type Z2=[(0, 0), (0, 1)] Z1=[(2, 2)]: 3 alcoves; Coxeter relations OK
+ raw s_i diagonal entries per alcove: {0: [-1.0, -1.0, -1.0], 1: [-1.0, -1.0, 1.0], 2: [-1.0, 0.5, -0.5], 3: [0.333, -0.333, 1.0]}
+ normalised W_J-invariants (vertex types r=0..3): {0: np.int64(0), 1: np.int64(0), 2: np.int64(1), 3: np.int64(1)}
+ type Z2=[(0, 0)] Z1=[(1, 2), (2, 2)]: 3 alcoves; Coxeter relations OK
+ raw s_i diagonal entries per alcove: {0: [-0.333, 0.333, 1.0], 1: [0.5, -1.0, -0.5], 2: [-1.0, -1.0, 1.0], 3: [-1.0, -1.0, -1.0]}
+ normalised W_J-invariants (vertex types r=0..3): {0: np.int64(1), 1: np.int64(1), 2: np.int64(0), 3: np.int64(0)}
+Exit 0

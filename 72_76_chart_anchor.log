@@ -1,0 +1,11 @@
+P_I: -al3 -3
+P_J near: [1, 2, 1, -4, -4, 5, -5, -8]
+sample y and near ratios: [('al1', '1'), ('al2', '2'), ('beta', '4'), ('gam', '5'), ('u', '1/3')] [-1/3, -2/3, -1/3, 4/3, 4/3, -5/3, 5/3, 8/3]
+far ratios: [-1/3, -1/3, -1/3, -1/3, -1/3, -1/3, -1/3, -1/3, -1/3, -1/3]
+Jacobian rows [1, 2, 3, 4, 7] columns (al1, al2, beta, gam, u) minor -u**3 at point -1/27
+sample relation n1²(n3²-n6)-n2⁴: 0
+T2: 2*al1 - beta*u at point 2/3
+T2 quadratic coefficients at point: 4 -28/9 universal remainder: 0
+surface elimination lex Gröbner basis: [n1, n2, n3 - n4/2, n4**2 - 4*n7/3, n4*n5 - 2*n8/3, n4*n8 - 2*n5*n7, n5**2*n7 - n8**2/3, n6 - n7/3]
+kernel equals six triangular equations both containments: True True
+surface example s=3,w=2: [0, 0, 1, 2, 2, 1, 3, 6]

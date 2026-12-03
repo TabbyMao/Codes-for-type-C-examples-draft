@@ -1,0 +1,4 @@
+dims: span A = 28 , span B = 28 , span(A+B) = 28
+dim V1 = 56 [5s]
+m=2: h0 span = 254 (parity/Cherednik: m=2 -> 254, m=3 -> 1132) [9s]
+m=3: h0 span = 1132 (parity/Cherednik: m=2 -> 254, m=3 -> 1132) [60s]

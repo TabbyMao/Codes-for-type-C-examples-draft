@@ -1,0 +1,7 @@
+T == sum_i D_i^2 on orbit sums, and orbit-sum shortcut exact: True
+ built level 10 (30 orbits) [0s]
+ built level 20 (192 orbits) [0s]
+ built level 30 (674 orbits) [1s]
+M=1: N=16; nonzero entries of r_s at the last three levels: [7, 7, 0] ->  f.d.
+M=2: N=31; nonzero entries of r_s at the last three levels: [81, 81, 0] ->  f.d.
+control c=17/30: N=2; nonzero entries of r_s at the last three levels: [1, 2] -> NOT f.d.

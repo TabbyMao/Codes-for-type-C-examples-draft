@@ -1,0 +1,5 @@
+python lattice_fixed.py 2 2 7 1,2 6
+Sp_4, vertex type r=2, p=7, a=[1, 2], window [-6,6]
+ P = (-1, -1)  untwisted #X = 1  isotypic traces: {(0, 0): 1}
+ P = (-1, 1)  untwisted #X = 0  isotypic traces: {(0, 0): 1, (1, 1): -1}
+ TOTAL isotypic traces: {(0, 0): 2, (1, 1): -1}

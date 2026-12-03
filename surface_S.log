@@ -1,0 +1,7 @@
+Pluecker coordinates nonzero on S: 40 (of 340), labels: 14
+moment polygon of the closure of S, vertices: [(1, 10), (3, 6), (6, 3), (10, 1)]
+ vertex (1, 10) carriers on S: [((1, 2), (0, 3), (0, 5))]
+ vertex (3, 6) carriers on S: [((2, 1), (1, 2), (0, 3))]
+ vertex (6, 3) carriers on S: [((3, 0), (2, 1), (1, 2))]
+ vertex (10, 1) carriers on S: [((3, 0), (2, 1), (5, 0))]
+p'_221 = {x^3,x^2y,x^5} (label (10,1)) in support: True

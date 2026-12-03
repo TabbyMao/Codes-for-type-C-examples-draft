@@ -1,0 +1,8 @@
+python hecke.py 2
+q=-1 Q=-1 n=1: dim H=2 dim J=1 #simples=1 dims=[1] (sum d^2 = dim H/J: True)
+q=-1 Q=-1 n=2: dim H=8 dim J=3 #simples=2 dims=[1, 2] (sum d^2 = dim H/J: True)
+q=-1 Q=+1 n=1: dim H=2 dim J=0 #simples=2 dims=[1, 1] (sum d^2 = dim H/J: True)
+q=-1 Q=+1 n=2: dim H=8 dim J=6 #simples=2 dims=[1, 1] (sum d^2 = dim H/J: True)
+q=+1 Q=-1 n=1: dim H=2 dim J=1 #simples=1 dims=[1] (sum d^2 = dim H/J: True)
+q=+1 Q=-1 n=2: dim H=8 dim J=6 #simples=2 dims=[1, 1] (sum d^2 = dim H/J: True)
+Exit 0

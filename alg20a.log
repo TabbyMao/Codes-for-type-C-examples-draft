@@ -1,0 +1,11 @@
+python dunkl.py 2 1/2 0
+H_(kappa,d)(B_2) with kappa=1/2, d=0
+relation check (n, tau=first bipartitions): True
+character table orthogonality: OK ( 5 irreps )
+ ((2,),()) h=0: fd dims=[1, 0] total=1
+ W-decomposition (all degrees): {((2,), ()): 1}
+ graded: [{((2,), ()): 1}]
+ ((),(2,)) h=0: fd dims=[1, 0] total=1
+ W-decomposition (all degrees): {((), (2,)): 1}
+ graded: [{((), (2,)): 1}]
+Exit 0

@@ -1,0 +1,2 @@
+near generators: 8 at weights [(5, -1), (2, 0), (-1, 1), (-1, 1), (-4, 2), (-2, 2), (-2, 2), (-5, 3)]; far ratios added: 10 at labels [(2, 13), (2, 13), (2, 13), (1, 14), (2, 13), (2, 13), (1, 14), (2, 13), (1, 14), (0, 15)]
+18 generators, lambda-degrees [3, 4, 5, 5, 6, 10, 10, 11, 68, 68, 68, 73, 68, 68, 73, 68, 73, 78]; written normal/p221_elim.sing [0s]

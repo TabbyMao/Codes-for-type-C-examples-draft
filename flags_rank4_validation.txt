@@ -1,0 +1,5 @@
+python validate_flag_runs.py
+n4p11split: V=30, I=29, alcoves=72, C=8, type5=19680
+n4p11sq: V=30, I=29, alcoves=72, C=16, type5=19680
+n4p13ns: V=30, I=29, alcoves=72, C=8, type5=36960
+n4p13sq: V=30, I=29, alcoves=72, C=16, type5=36232

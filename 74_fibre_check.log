@@ -1,0 +1,101 @@
+// ** Could not find dynamic library: p_Procs_FieldQ.so (path )
+// ** Singular will work properly, but much slower.
+// ** See the INSTALL section in the Singular manual for details.
+elimination: seconds, number of relations:
+0
+24
+dim N:
+5
+relations (minimal generators):
+9
+2*n2^3-2*n1*n2*n3+n1*n2*n4+n1^2*n5,
+2*n2^2*n3-2*n1*n3^2-n2^2*n4-n1*n2*n5+2*n1*n6,
+3*n2*n4^2-6*n2^2*n5+6*n1*n3*n5+3*n1*n4*n5-4*n2*n7-4*n1*n8,
+4*n2*n3*n4-n2*n4^2+2*n2^2*n5+2*n1*n3*n5-n1*n4*n5-4*n2*n6,
+3*n2*n4*n6+3*n1*n5*n6-4*n2*n3*n7+n2*n4*n7+n1*n5*n7-2*n2^2*n8-2*n1*n3*n8,
+3*n3^2*n4^2-3*n2^2*n5^2-3*n4^2*n6+6*n2*n5*n6-4*n3^2*n7-2*n2*n5*n7+4*n6*n7-4*n2*n3*n8+2*n2*n4*n8,
+6*n3^3*n4-3*n3^2*n4^2+6*n2*n3^2*n5+3*n2^2*n5^2-6*n3^2*n6-6*n3*n4*n6+3*n4^2*n6-9*n2*n5*n6+6*n6^2+2*n3^2*n7+n2*n5*n7-2*n6*n7+2*n2*n3*n8-n2*n4*n8,
+6*n3^2*n4*n5+6*n2*n3*n5^2-6*n3*n5*n6-3*n4*n5*n6+2*n3*n5*n7-n4*n5*n7-4*n3*n4*n8+n4^2*n8-2*n2*n5*n8+4*n6*n8,
+9*n5*n6^2-12*n3^2*n5*n7+6*n5*n6*n7+n5*n7^2+6*n3^2*n4*n8-6*n2*n3*n5*n8-6*n3*n6*n8-3*n4*n6*n8+2*n3*n7*n8-n4*n7*n8+2*n2*n8^2
+
+// 'normal' created a list, say nor, of two elements.
+// To see the list type
+      nor;
+
+// * nor[1] is a list of 1 ring(s).
+// To access the i-th ring nor[1][i], give it a name, say Ri, and type
+     def R1 = nor[1][1]; setring R1; norid; normap;
+// For the other rings type first (if R is the name of your base ring)
+     setring R;
+// and then continue as for R1.
+// Ri/norid is the affine algebra of the normalization of R/P_i where
+// P_i is the i-th component of a decomposition of the input ideal id
+// and normap the normalization map from R to Ri/norid.
+
+// * nor[2] is a list of 1 ideal(s). Let ci be the last generator
+// of the ideal nor[2][i]. Then the integral closure of R/P_i is
+// generated as R-submodule of the total ring of fractions by
+// 1/ci * nor[2][i].
+normal(): seconds
+3
+denominator:
+n2
+numerators:
+U[1]=n1*n8
+U[2]=n1*n5
+U[3]=n1*n3^2-n1*n6
+U[4]=9*n4*n5*n6^2-12*n3*n5*n6*n7+4*n3*n5*n7^2-n4*n5*n7^2-6*n3*n4*n6*n8+3*n4^2*n6*n8+8*n3^2*n7*n8-6*n3*n4*n7*n8+n4^2*n7*n8
+U[5]=9*n4^2*n5*n6-3*n4^2*n5*n7-12*n5*n6*n7+4*n5*n7^2-6*n3*n4^2*n8+3*n4^3*n8+8*n3*n7*n8-4*n4*n7*n8
+U[6]=n2
+dim Supp(Ntilde/N):
+2
+components:
+1
+component 1 dim 2
+n1,
+n2,
+n3-1/2*n4,
+n6-1/3*n7,
+n4^2-4/3*n7,
+n4*n5-2/3*n8,
+n5*n7-1/2*n4*n8
+Hilbert numerators of S/(c+K) and S/(U+c+K):
+1,0,0,0,-1,0,0,0,0,0,0,0,-1,-1,-2,0,1,2,2,-1,-2,-2,2,4,6,2,-3,-5,-5,1,3,4,0,-5,-5,-4,2,4,5,1,-2,-2,-2,2,2,2,0,-1,-2,-1,0,0,1,0
+1,0,0,0,-1,0,0,0,0,-1,0,0,0,0,-1,0,0,1,1,1,-1,-1,0,1,3,1,-1,-2,-2,1,1,2,0,-2,-2,-2,1,1,2,-1,-1,-1,0,1,1,1,0,0,-1,0
+original coordinates map:
+n1,
+n2,
+n3,
+n4,
+n5,
+n6,
+n7,
+n8
+normalization ambient ring:
+// coefficients: QQ considered as a field
+// number of vars : 13
+//        block   1 : ordering dp
+//                  : names    T(1) T(2) T(3) T(4) T(5)
+//        block   2 : ordering wp
+//                  : names    n1 n2 n3 n4 n5 n6 n7 n8
+//                  : weights   3  4  5  5  6 10 10 11
+//        block   3 : ordering C
+Actual finite fibre dimension and vector dimension over Q:
+0
+2
+reduced fibre vector dimension over Q:
+1
+linear forms of the reduced fibre:
+n1,
+n2,
+n4,
+n3,
+n5,
+n7,
+n6,
+n8,
+T(5),
+T(4),
+T(3),
+T(2),
+T(1)

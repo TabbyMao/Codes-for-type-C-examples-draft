@@ -1,0 +1,4 @@
+m=1: dim R_m=56 (42 bigraded pieces, max 3), dim (Phi R)_m=28 [0s]
+m=2: dim R_m=429 (143 bigraded pieces, max 9), dim (Phi R)_m=254 [0s]
+coordinate label (6, 3) monomials [(0, 3, 0, 0, 0), (1, 1, 1, 0, 0), (0, 1, 0, 1, 0)] residue rank 2 kernel dim 1 span dim 1
+ideal label (6, 3) monomials [(0, 3, 0, 0, 0), (1, 1, 1, 0, 0), (0, 1, 0, 1, 0)] residue rank 3 kernel dim 0 span dim 0

@@ -1,0 +1,11 @@
+python inspect_flags_input.py
+(frozenset({(0, 0)}), frozenset()) [(5, -1)]
+(frozenset(), frozenset()) [(1, -1)]
+(frozenset(), frozenset({(1, 1)})) [(1, -5)]
+twists 0 {(-2, 0): [0, 2, 2, 0], (0, 0): [1, 1, 1, 1]}
+twists 1 {(-1, 0): [8, 8, 8, 8]}
+twists 2 {(-1, -1): [1, 1, 1, 1], (-1, 1): [0, 2, 2, 0]}
+nonsquare and masks 3 1 32
+hist (0, 0) (array([ 0, 18]), array([6, 2]))
+hist (1, 0) (array([ 0,  1, 18, 32]), array([2, 2, 2, 2]))
+rank4 flag counts [2336544, 6097560]

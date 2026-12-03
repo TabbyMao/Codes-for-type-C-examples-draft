@@ -1,0 +1,9 @@
+python monodromy.py
+n=2 q2: kappa-part of tau, sigma1: {'tau': np.float64(1.0), 'sigma1': np.float64(-1.0), 'eps1': np.float64(-1.0), 'eps2': np.float64(-1.0)}
+n=2 q1: kappa-part of tau, sigma1: {'tau': np.float64(-1.0), 'sigma1': np.float64(-1.0), 'eps1': np.float64(-1.0), 'eps2': np.float64(-1.0)}
+n=3: number of words (length<=3) with different trace on the 3-dim parts: 42
+ first few: [(('tau',), np.float64(-1.0), np.float64(3.0)), (('tau', 'sigma1'), np.float64(1.0), np.float64(-1.0)), (('tau', 'eps1'), np.float64(3.0), np.float64(-1.0)), (('sigma1', 'tau'), np.float64(1.0), np.float64(-1.0)), (('eps1', 'tau'), np.float64(3.0), np.float64(-1.0)), (('tau', 'tau', 'tau'), np.float64(-1.0), np.float64(3.0))]
+ tau: tr_I = -1.000, tr_II = +3.000
+ sigma1: tr_I = -1.000, tr_II = -1.000
+ sigma2: tr_I = -1.000, tr_II = -1.000
+Exit 0

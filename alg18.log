@@ -1,0 +1,19 @@
+python trinh_endo.py
+D_4 generic degrees: sum dim*Deg = [G:B] check passed
+ L ((4,), ()) dim 66
+ L ((), (4,)) dim 66
+ L ((3,), (1,)) dim 15
+ L ((1,), (3,)) dim 15
+ {(),(1, 1, 1, 1)}: Deg^D4(q) = q**12                                         predicted coeff    1 observed [1, 1]
+ {(),(2, 1, 1)}: Deg^D4(q) = q**6*(q**2 - q + 1)*(q**2 + q + 1)            predicted coeff    3 observed [3, 3]
+ {(),(2, 2)}: Deg^D4(q) = q**3*(q**2 + 1)**2*(q**2 - q + 1)/2           predicted coeff   -6 observed [-6, -6]
+ {(),(3, 1)}: Deg^D4(q) = q**2*(q**2 - q + 1)*(q**2 + q + 1)            predicted coeff    3 observed [3, 3]
+ {(),(4,)}: Deg^D4(q) = 1                                             predicted coeff    1 observed [1, 1]
+ {(1,),(1, 1, 1)}: Deg^D4(q) = q**7*(q**2 + 1)**2                            predicted coeff   -4 observed [-4, -4]
+ {(1,),(2, 1)}: Deg^D4(q) = q**3*(q + 1)**4*(q**2 - q + 1)/2              predicted coeff    0 observed [0, 0]
+ {(1,),(3,)}: Deg^D4(q) = q*(q**2 + 1)**2                               predicted coeff   -4 observed [-4, -4]
+ {(1, 1),(1, 1)}: Deg^D4(q) = q**6*(q**2 - q + 1)*(q**2 + q + 1)            predicted coeff    6 observed [6]
+ {(1, 1),(2,)}: Deg^D4(q) = q**3*(q**2 + 1)**2*(q**2 + q + 1)/2           predicted coeff   -2 observed [-2, -2]
+ {(2,),(2,)}: Deg^D4(q) = q**2*(q**2 - q + 1)*(q**2 + q + 1)            predicted coeff    6 observed [6]
+ENDOSCOPIC IDENTITY HOLDS
+Exit 0

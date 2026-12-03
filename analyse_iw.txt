@@ -1,0 +1,126 @@
+python analyse_iw.py
+n4p11split p=11 eps=-1 a_p(C)=+4
+n4p11sq p=11 eps=+1 a_p(C)=-4
+n4p13ns p=13 eps=-1 a_p(C)=+6
+n4p13sq p=13 eps=+1 a_p(C)=-2
+
+ 1 m= 1 Z2=() Z1=()
+ triv: Tate 1p^0 + 3p^1 + 5p^2 + 6p^3 + 5p^4 + 3p^5 + 1p^6 H1(C)-mult 0                dim  24 p=11 check OK
+ j2  : Tate 0                            H1(C)-mult 0                dim   0 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+ 2 m= 1 Z2=() Z1=((3, 3),)
+ triv: Tate 1p^0 + 3p^1 + 5p^2 + 5p^3 + 3p^4 + 1p^5 H1(C)-mult 0                dim  18 p=11 check OK
+ j2  : Tate 1p^1 + 2p^2 + 2p^3 + 1p^4    H1(C)-mult 0                dim   6 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+ 3 m= 1 Z2=((0, 0),) Z1=()
+ triv: Tate 1p^0 + 3p^1 + 5p^2 + 5p^3 + 3p^4 + 1p^5 H1(C)-mult 0                dim  18 p=11 check OK
+ j2  : Tate 1p^1 + 2p^2 + 2p^3 + 1p^4    H1(C)-mult 0                dim   6 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+ 4 m= 1 Z2=() Z1=((2, 3), (3, 3))
+ triv: Tate 1p^0 + 3p^1 + 4p^2 + 3p^3 + 1p^4 H1(C)-mult 0                dim  12 p=11 check OK
+ j2  : Tate 1p^1 + 2p^2 + 1p^3           H1(C)-mult 0                dim   4 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+ 5 m= 1 Z2=((0, 0),) Z1=((3, 3),)
+ triv: Tate 1p^0 + 3p^1 + 4p^2 + 3p^3 + 1p^4 H1(C)-mult 1p^1 + 1p^2      dim  16 p=11 check OK
+ j2  : Tate 2p^1 + 4p^2 + 2p^3           H1(C)-mult 0                dim   8 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+ 6 m= 1 Z2=((0, 0), (0, 1)) Z1=()
+ triv: Tate 1p^0 + 3p^1 + 4p^2 + 3p^3 + 1p^4 H1(C)-mult 0                dim  12 p=11 check OK
+ j2  : Tate 1p^1 + 2p^2 + 1p^3           H1(C)-mult 0                dim   4 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+ 7 m= 1 Z2=() Z1=((1, 3), (2, 3), (3, 3))
+ triv: Tate 1p^0 + 2p^1 + 2p^2 + 1p^3    H1(C)-mult 0                dim   6 p=11 check OK
+ j2  : Tate 1p^1 + 1p^2                  H1(C)-mult 0                dim   2 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+ 8 m= 1 Z2=() Z1=((2, 2), (2, 3), (3, 3))
+ triv: Tate 1p^0 + 3p^1 + 3p^2 + 1p^3    H1(C)-mult 0                dim   8 p=11 check OK
+ j2  : Tate 1p^0 + 3p^1 + 3p^2 + 1p^3    H1(C)-mult 0                dim   8 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+ 9 m= 1 Z2=((0, 0),) Z1=((2, 3), (3, 3))
+ triv: Tate 1p^0 + 3p^1 + 3p^2 + 1p^3    H1(C)-mult 1p^1             dim  10 p=11 check OK
+ j2  : Tate 2p^1 + 2p^2                  H1(C)-mult 1p^1             dim   6 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+10 m= 1 Z2=((0, 0), (0, 1)) Z1=((3, 3),)
+ triv: Tate 1p^0 + 3p^1 + 3p^2 + 1p^3    H1(C)-mult 1p^1             dim  10 p=11 check OK
+ j2  : Tate 2p^1 + 2p^2                  H1(C)-mult 1p^1             dim   6 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+11 m= 1 Z2=((0, 0), (0, 1), (0, 2)) Z1=()
+ triv: Tate 1p^0 + 2p^1 + 2p^2 + 1p^3    H1(C)-mult 0                dim   6 p=11 check OK
+ j2  : Tate 1p^1 + 1p^2                  H1(C)-mult 0                dim   2 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+12 m= 1 Z2=((0, 0), (0, 1), (1, 1)) Z1=()
+ triv: Tate 1p^0 + 3p^1 + 3p^2 + 1p^3    H1(C)-mult 0                dim   8 p=11 check OK
+ j2  : Tate 1p^0 + 3p^1 + 3p^2 + 1p^3    H1(C)-mult 0                dim   8 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+13 m= 1 Z2=() Z1=((1, 3), (2, 2), (2, 3), (3, 3))
+ triv: Tate 1p^0 + 2p^1 + 1p^2           H1(C)-mult 0                dim   4 p=11 check OK
+ j2  : Tate 1p^0 + 2p^1 + 1p^2           H1(C)-mult 0                dim   4 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+14 m= 3 Z2=((0, 0),) Z1=((1, 3), (2, 3), (3, 3))
+ triv: Tate 1p^0 + 2p^1 + 1p^2           H1(C)-mult 0                dim   4 p=11 check OK
+ j2  : Tate 0                            H1(C)-mult 1p^0 + 1p^1      dim   4 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+15 m= 1 Z2=((0, 0),) Z1=((2, 2), (2, 3), (3, 3))
+ triv: Tate 1p^0 + 2p^1 + 1p^2           H1(C)-mult 1p^0 + 1p^1      dim   8 p=11 check OK
+ j2  : Tate 1p^0 + 2p^1 + 1p^2           H1(C)-mult 1p^0 + 1p^1      dim   8 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+16 m= 2 Z2=((0, 0), (0, 1)) Z1=((2, 3), (3, 3))
+  ('triv', 'negative', 246, -10)
+ j2  : Tate 2p^1                         H1(C)-mult 0                dim   2 p=11 check OK
+ j1 values per point: [[-22, 22], [-22, 22], [-26, 26], [-26, 26]]
+17 m= 3 Z2=((0, 0), (0, 1), (0, 2)) Z1=((3, 3),)
+ triv: Tate 1p^0 + 2p^1 + 1p^2           H1(C)-mult 0                dim   4 p=11 check OK
+ j2  : Tate 0                            H1(C)-mult 1p^0 + 1p^1      dim   4 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+18 m= 1 Z2=((0, 0), (0, 1), (0, 2), (1, 1)) Z1=()
+ triv: Tate 1p^0 + 2p^1 + 1p^2           H1(C)-mult 0                dim   4 p=11 check OK
+ j2  : Tate 1p^0 + 2p^1 + 1p^2           H1(C)-mult 0                dim   4 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+19 m= 1 Z2=((0, 0), (0, 1), (1, 1)) Z1=((3, 3),)
+ triv: Tate 1p^0 + 2p^1 + 1p^2           H1(C)-mult 1p^0 + 1p^1      dim   8 p=11 check OK
+ j2  : Tate 1p^0 + 2p^1 + 1p^2           H1(C)-mult 1p^0 + 1p^1      dim   8 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+20 m= 3 Z2=((0, 0),) Z1=((1, 3), (2, 2), (2, 3), (3, 3))
+ triv: Tate 1p^0 + 1p^1                  H1(C)-mult 1p^0             dim   4 p=11 check OK
+ j2  : Tate 1p^0 + 1p^1                  H1(C)-mult 1p^0             dim   4 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+21 m= 3 Z2=((0, 0), (0, 1)) Z1=((1, 3), (2, 3), (3, 3))
+ triv: Tate 1p^0 + 1p^1                  H1(C)-mult 0                dim   2 p=11 check OK
+ j2  : Tate 0                            H1(C)-mult 1p^0             dim   2 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+22 m= 4 Z2=((0, 0), (0, 1)) Z1=((2, 2), (2, 3), (3, 3))
+ triv: Tate 1p^0 + 1p^1                  H1(C)-mult 0                dim   2 p=11 check OK
+ j2  : Tate 1p^0 + 1p^1                  H1(C)-mult 0                dim   2 p=11 check OK
+ j1 values per point: [[-12, 12], [-12, 12], [-14, 14], [-14, 14]]
+23 m= 3 Z2=((0, 0), (0, 1), (0, 2)) Z1=((2, 3), (3, 3))
+ triv: Tate 1p^0 + 1p^1                  H1(C)-mult 0                dim   2 p=11 check OK
+ j2  : Tate 0                            H1(C)-mult 1p^0             dim   2 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+24 m= 3 Z2=((0, 0), (0, 1), (0, 2), (1, 1)) Z1=((3, 3),)
+ triv: Tate 1p^0 + 1p^1                  H1(C)-mult 1p^0             dim   4 p=11 check OK
+ j2  : Tate 1p^0 + 1p^1                  H1(C)-mult 1p^0             dim   4 p=11 check OK
+ j1 values per point: [[0], [0], [0], [0]]
+25 m= 4 Z2=((0, 0), (0, 1), (1, 1)) Z1=((2, 3), (3, 3))
+ triv: Tate 1p^0 + 1p^1                  H1(C)-mult 0                dim   2 p=11 check OK
+ j2  : Tate 1p^0 + 1p^1                  H1(C)-mult 0                dim   2 p=11 check OK
+ j1 values per point: [[-12, 12], [-12, 12], [-14, 14], [-14, 14]]
+26 m=13 Z2=((0, 0), (0, 1)) Z1=((1, 3), (2, 2), (2, 3), (3, 3))
+ triv: Tate 1p^0                         H1(C)-mult 0                dim   1 p=11 check OK
+ j2  : Tate 1p^0                         H1(C)-mult 0                dim   1 p=11 check OK
+ j1 values per point: [[-1, 1], [-1, 1], [-1, 1], [-1, 1]]
+27 m= 1 Z2=((0, 0), (0, 1), (0, 2)) Z1=((2, 2), (2, 3), (3, 3))
+ triv: Tate 1p^0                         H1(C)-mult 0                dim   1 p=11 check OK
+ j2  : Tate 1p^0                         H1(C)-mult 0                dim   1 p=11 check OK
+ j1 values per point: [[-1, 1], [-1, 1], [-1, 1], [-1, 1]]
+28 m=13 Z2=((0, 0), (0, 1), (0, 2), (1, 1)) Z1=((2, 3), (3, 3))
+ triv: Tate 1p^0                         H1(C)-mult 0                dim   1 p=11 check OK
+ j2  : Tate 1p^0                         H1(C)-mult 0                dim   1 p=11 check OK
+ j1 values per point: [[-1, 1], [-1, 1], [-1, 1], [-1, 1]]
+29 m= 1 Z2=((0, 0), (0, 1), (1, 1)) Z1=((1, 3), (2, 3), (3, 3))
+ triv: Tate 1p^0                         H1(C)-mult 0                dim   1 p=11 check OK
+ j2  : Tate 1p^0                         H1(C)-mult 0                dim   1 p=11 check OK
+ j1 values per point: [[-1, 1], [-1, 1], [-1, 1], [-1, 1]]
+
+real	0m0.133s
+user	0m0.837s
+sys	0m0.020s

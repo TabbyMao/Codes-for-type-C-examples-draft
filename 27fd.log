@@ -1,0 +1,5 @@
+ built level 40 (1747 orbits) [4s]
+ built level 50 (3765 orbits) [18s]
+ built level 60 (7166 orbits) [81s]
+M=3: N=46; nonzero entries at N-2,N-1,N: [367, 367, 0], max digits 157 -> f.d.
+M=4: N=61; nonzero entries at N-2,N-1,N: [1078, 1079, 0], max digits 223 -> f.d.

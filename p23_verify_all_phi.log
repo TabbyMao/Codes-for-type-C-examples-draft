@@ -1,0 +1,72 @@
+ relation in bidegree (1, -1): identically zero: True
+ relation in bidegree (1, -1): identically zero: True
+ relation in bidegree (0, -6): identically zero: True
+ relation in bidegree (1, -2): identically zero: True
+ relation in bidegree (1, -2): identically zero: True
+ relation in bidegree (2, 3): identically zero: True
+ relation in bidegree (2, 2): identically zero: True
+ relation in bidegree (2, 2): identically zero: True
+ relation in bidegree (2, 2): identically zero: True
+(1) all 9 relations hold identically: True [0s]
+(2) Phi-type coordinates: 252, basis of their span on the chart: 28
+ all 28 expressions verified exactly at rational points [13s]
+written normal/phi_p23.sing
+// ** Could not find dynamic library: p_Procs_FieldIndep.so (path )
+// ** Singular will work properly, but much slower.
+// ** See the INSTALL section in the Singular manual for details.
+phi 1
+1
+phi 2
+1
+phi 3
+1
+phi 4
+1
+phi 5
+1
+phi 6
+1
+phi 7
+1
+phi 8
+1
+phi 9
+1
+phi 10
+1
+phi 11
+1
+phi 12
+1
+phi 13
+1
+phi 14
+1
+phi 15
+1
+phi 16
+1
+phi 17
+1
+phi 18
+1
+phi 19
+1
+phi 20
+1
+phi 21
+1
+phi 22
+1
+phi 23
+1
+phi 24
+1
+phi 25
+1
+phi 26
+1
+phi 27
+1
+phi 28
+1

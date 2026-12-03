@@ -1,0 +1,6 @@
+python lattice_fast2.py 4 13 1,2,3,4 1,2,3,4 n4p13ns
+n=4 p=13 Q1=diag[1, 2, 3, 4] Q2=diag[1, 2, 3, 4]: 30 vertex components, 29 nonempty alcove types, alcoves: 72
+
+real	2m29.225s
+user	2m1.493s
+sys	0m13.159s

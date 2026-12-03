@@ -1,0 +1,5 @@
+m=1: dim R_m=56 (42 bigraded pieces, max 3), dim (Phi R)_m=28 [1s]
+m=2: dim R_m=429 (143 bigraded pieces, max 9), dim (Phi R)_m=254 [1s]
+w (15, 0) [(0, 0, 0, 0, 0)] 1 1
+w (9, 4) [(3, 1, 0, 0, 0)] 1 1
+w (6, 3) [(0, 3, 0, 0, 0), (1, 1, 1, 0, 0), (0, 1, 0, 1, 0)] 1 0

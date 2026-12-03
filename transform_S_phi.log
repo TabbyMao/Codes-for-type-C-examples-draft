@@ -1,0 +1,8 @@
+m=1: dim R_m=56 (42 bigraded pieces, max 3), dim (Phi R)_m=28 [5s]
+m=2: dim R_m=429 (143 bigraded pieces, max 9), dim (Phi R)_m=254 [5s]
+m=3: dim R_m=1734 (304 bigraded pieces, max 19), dim (Phi R)_m=1132 [5s]
+m=4: dim R_m=5072 (525 bigraded pieces, max 34), dim (Phi R)_m=3542 [5s]
+(I_Sbar)_1: dim 42 (V_1 has 56; codim = number of labels on S)
+[Phi-module] m=1: dim E'_m = 28, dim (Phi R_C)_m = 28, excess = 0 weights with excess: 0 [6s]
+[Phi-module] m=2: dim E'_m = 254, dim (Phi R_C)_m = 254, excess = 0 weights with excess: 0 [7s]
+[Phi-module] m=3: dim E'_m = 1132, dim (Phi R_C)_m = 1132, excess = 0 weights with excess: 0 [12s]

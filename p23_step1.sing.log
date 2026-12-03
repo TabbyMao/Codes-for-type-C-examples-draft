@@ -1,0 +1,16 @@
+// ** Could not find dynamic library: p_Procs_FieldIndep.so (path )
+// ** Singular will work properly, but much slower.
+// ** See the INSTALL section in the Singular manual for details.
+dim Spec B (from the 9 relations):
+5
+number of minimal primes of I:
+1
+I radical with that prime (prime check: generators of the prime reduce to 0 mod I):
+1
+dim of Z (local), dim of Z_red components:
+4
+components of Z near p'_23 (dims):
+4
+4
+Hilbert series numerator check skipped; elapsed:
+0
