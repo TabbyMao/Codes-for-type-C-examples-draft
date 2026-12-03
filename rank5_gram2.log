@@ -1,0 +1,18 @@
+level   polynomial_degree   exact_rank
+    0                   5            1
+    1                   7            1
+    2                   9            2
+    3                  11            3
+    4                  13            5
+    5                  15            7
+    6                  17            9
+    7                  19           10
+    8                  21           11
+    9                  23           12
+   10                  25           12
+   11                  27           12
+   12                  29           12
+   13                  31           12
+   14                  33           12
+   15                  35           12
+total by finite-dimensional sl2 symmetry: 254

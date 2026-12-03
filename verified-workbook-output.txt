@@ -1,0 +1,28 @@
+C2. Flags, Frobenius and the simple with trivial lowest type
+q2-isotropic lines over C: [(sqrt(-2),1)], [(-sqrt(-2),1)]
+q1-isotropic covector lines over C: [(I,1)], [(-I,1)]
+r = 0 jumps = (-2, 0) counts = [0, 2, 2, 0] traces = {(0, 0): 1, (1, 1): -1}
+r = 2 jumps = (-1, -1) counts = [1, 1, 1, 1] traces = {(0, 0): 1, (1, 1): 0}
+r = 1 jumps = (-1, 0) counts = [8, 8, 8, 8] traces = {(0, 0): 8, (1, 1): 0}
+r = 2 jumps = (-1, 1) counts = [0, 2, 2, 0] traces = {(0, 0): 1, (1, 1): -1}
+r = 0 jumps = (0, 0) counts = [1, 1, 1, 1] traces = {(0, 0): 1, (1, 1): 0}
+rank of the Dunkl recursion by polynomial degree: fd [1, 2, 1, 0]
+Groebner basis of the hand-calculated degree-two radical ideal: [x**2 - y**2, x*y, y**3]
+C3. A finite four-point flag locus
+coordinates of the four lines over C: [(1, sqrt(2)*I, 1), (1, -sqrt(2)*I, 1), (-1, sqrt(2)*I, 1), (-1, -sqrt(2)*I, 1)]
+twists in lexicographic bit order: [0, 0, 4, 0, 0, 4, 0, 0]
+trace by even character: {(0, 0, 0): 1, (0, 1, 1): -1, (1, 0, 1): 1, (1, 1, 0): -1}
+affine flag case: distinct types, total alcoves: 8 12
+lowest type ((3,), ()) fd [1, 3, 6, 6, 6, 3, 1, 0] sum 26
+lowest type ((), (3,)) fd [1, 0] sum 1
+C4. Same diagonal pencil, independent small finite-field enumeration
+p=5: vertex records, nonempty Iwahori types, total alcoves: (30, 29, 72)
+Report's four Cartan runs: summing the supplied fitted decomposition under its cohomology assumptions:
+triv: 296 Tate 258 H1(C) copies 14 K3 non-Tate 10
+j2 : 192 Tate 132 H1(C) copies 30
+j1 per character: 48  total: 776
+C5. Spherical space and a point on the Quot chart
+full top-degree constraint: 40 spherical rank mod 1000003 = 28
+{5: 1, 7: 1, 9: 2, 11: 2, 13: 2, 15: 2, 17: 2, 19: 2, 21: 2, 23: 2, 25: 2, 27: 2, 29: 2, 31: 2, 33: 1, 35: 1}
+exact rational chart at (1,2,3,4,5): P23, P221, numerator = -4 -3 1
+ratios = -1/4 -1/3
