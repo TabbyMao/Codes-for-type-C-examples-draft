@@ -1,0 +1,20 @@
+LIB "primdec.lib";
+ring r = 0, (z1,z2,z3,z4,z5,z6,z7,z8), wp(1,2,2,3,3,3,4,4);
+execute(read("rel_p23_D12.sing"));
+execute(read("phi_p23.sing"));
+proc same(ideal A, ideal B) { return((size(reduce(A, std(B))) == 0) && (size(reduce(B, std(A))) == 0)); }
+ideal sI = std(I);
+list LZ = minAssGTZ(I + PHI);
+ideal Jsing = I + minor(jacob(I), 3);
+list LS = minAssGTZ(Jsing);
+ideal S23 = I + ideal(z2, z4, z5, z7, z8);
+"dim of the HF-(2,3) stratum near p'_23:"; dim(std(S23));
+list L23 = minAssGTZ(S23);
+"Sing(X) = HF-(2,3) stratum (as reduced sets):"; size(LS) == 1 && size(L23) == 1 && same(LS[1], L23[1]);
+"(2,3)-stratum is the discriminant surface: its prime contains disc, and z2,z4,z5,z7,z8:"; print(simplify(std( L23[1]), 1));
+"Sing inside Z:"; dim(std(Jsing + PHI)) == dim(std(Jsing));
+"dim (Z_1 cap Z_2):"; dim(std(LZ[1] + LZ[2]));
+"Z_1 cap Z_2 contains the (2,3)-stratum:"; size(reduce(LZ[1] + LZ[2], std(L23[1]))) == 0;
+ideal Edge = I + ideal(3*z3 - z1^2, 27*z6 - z1^3);
+"E_Delta inside Z:"; dim(std(Edge + PHI)) == dim(std(Edge));
+quit;

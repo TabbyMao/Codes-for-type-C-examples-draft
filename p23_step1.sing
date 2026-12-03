@@ -1,0 +1,16 @@
+LIB "primdec.lib";
+ring r = 0, (z1,z2,z3,z4,z5,z6,z7,z8), wp(1,2,2,3,3,3,4,4);
+execute(read("rel_p23_D12.sing"));
+execute(read("phi_p23.sing"));
+int t = timer;
+ideal sI = std(I);
+"dim Spec B (from the 9 relations):"; dim(sI);
+list L = minAssGTZ(I);
+"number of minimal primes of I:"; size(L);
+"I radical with that prime (prime check: generators of the prime reduce to 0 mod I):"; size(reduce(L[1], sI)) == 0;
+ideal sZ = std(I + PHI);
+"dim of Z (local), dim of Z_red components:"; dim(sZ);
+list LZ = minAssGTZ(I + PHI);
+"components of Z near p'_23 (dims):"; int i; for (i = 1; i <= size(LZ); i++) { dim(std(LZ[i])); }
+"Hilbert series numerator check skipped; elapsed:"; timer - t;
+quit;

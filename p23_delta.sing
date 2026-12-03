@@ -1,0 +1,17 @@
+LIB "normal.lib";
+ring r = 0, (z1,z2,z3,z4,z5,z6,z7,z8), wp(1,2,2,3,3,3,4,4);
+execute(read("rel_p23_D12.sing"));
+proc same(ideal A, ideal B) { return((size(reduce(A, std(B))) == 0) && (size(reduce(B, std(A))) == 0)); }
+list nor = normal(I, "isPrim");
+ideal U = nor[2][1]; poly c = U[size(U)];
+ideal Cd = std(ideal(c) + I); ideal Ud = std(U + ideal(c) + I);
+ideal annDelta = std(quotient(Cd, Ud));
+ideal IS = std(I + ideal(z1^2-3*z3, z4-1/2*z5, z1*z3-9*z6, z1*z2-3/2*z5, z7-1/2*z8, z1*z5-3*z8, z3^2-3*z1*z6, z2*z3-1/2*z1*z5, z2*z6-1/6*z1*z8, z3*z5-z1*z8, z5*z6-1/3*z3*z8, z5^2-2*z2*z8));
+"Ann(delta) = I_S (delta is an O_S-module):"; same(annDelta, IS);
+"Ann(delta) contained in I_S:"; size(reduce(annDelta, IS)) == 0;
+def RN = nor[1][1]; setring RN;
+ideal L = std(simplify(jet(norid, 1), 2));
+"normalization: number of independent linear parts of its relations, embedding dimension at the vertex:"; size (L); nvars(RN) - size(L);
+ideal fib = std(norid + ideal(z1,z2,z3,z4,z5,z6,z7,z8));
+"dimension of the fibre of the normalization over p'_23 (0 = single point, unibranch):"; dim(fib);
+quit;

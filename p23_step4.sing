@@ -1,0 +1,21 @@
+LIB "primdec.lib";
+ring r = 0, (z1,z2,z3,z4,z5,z6,z7,z8), wp(1,2,2,3,3,3,4,4);
+execute(read("rel_p23_D12.sing"));
+execute(read("phi_p23.sing"));
+proc same(ideal A, ideal B) { return((size(reduce(A, std(B))) == 0) && (size(reduce(B, std(A))) == 0)); }
+ideal sI = std(I);
+ideal Jsing = I + minor(jacob(I), 3);
+list LS = minAssGTZ(Jsing);
+"prime ideal of Sing(X) near p'_23:"; print(simplify(std(LS[1]), 1));
+ideal C = quotient(I + ideal(z1^2 - 3*z3), 9*z6 - z1*z3);
+"r := (9 z6 - z1 z3)/(2 (z1^2 - 3 z3)) satisfies the cubic (integral):";
+poly a = z1; poly b = z3; poly c = z6;
+// check (9c-ab)^3 + 2a(9c-ab)^2 (a^2-3b) + 4 b (9c-ab)(a^2-3b)^2 + 8 c (a^2-3b)^3 in I (r^3 + a r^2 + b r + c = 0 times 8(a^2-3b)^3)
+poly Fr = (9*c-a*b)^3 + 2*a*(9*c-a*b)^2*(a^2-3*b) + 4*b*(9*c-a*b)*(a^2-3*b)^2 + 8*c*(a^2-3*b)^3;
+reduce(Fr, sI) == 0;
+"dim of the locus where r is not regular, V(B : r):"; dim(std(C));
+list LC = minAssGTZ(C);
+"its components (dims):"; int i; for (i = 1; i <= size(LC); i++) { dim(std(LC[i])); }
+"equal to Sing(X):"; size(LC) == 1 && same(LC[1], LS[1]);
+"Sing cap (2,3)-stratum, dim:"; dim(std(Jsing + ideal(z2, z4, z5, z7, z8)));
+quit;

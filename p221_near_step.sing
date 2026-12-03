@@ -1,0 +1,25 @@
+LIB "normal.lib";
+execute(read("p221_near.sing"));
+int t = timer;
+ideal K = eliminate(E, a0*a1*b*c*u);
+"elimination: seconds, number of relations:"; timer - t; size(K);
+ring S = 0, (n1,n2,n3,n4,n5,n6,n7,n8), wp(3,4,5,5,6,10,10,11);
+ideal K = imap(R, K); ideal sK = std(K);
+"dim N:"; dim(sK);
+"relations (minimal generators):"; K = minbase(K); size(K); print(K);
+t = timer;
+list nor = normal(K, "isPrim");
+"normal(): seconds"; timer - t;
+ideal U = nor[2][1]; poly cc = U[size(U)];
+"denominator:"; cc; "numerators:"; U;
+ideal Cd = std(ideal(cc) + K); ideal Ud = std(U + ideal(cc) + K);
+ideal annD = std(quotient(Cd, Ud));
+"dim Supp(Ntilde/N):"; dim(annD);
+list LA = minAssGTZ(annD); "components:"; size(LA);
+int i; for (i = 1; i <= size(LA); i++) { "component", i, "dim", dim(std(LA[i])); print(simplify(std(LA[i]),1)) ; }
+intvec w = 3,4,5,5,6,10,10,11;
+"Hilbert numerators of S/(c+K) and S/(U+c+K):"; hilb(Cd, 1, w); hilb(Ud, 1, w);
+def RN = nor[1][1]; setring RN;
+"normalization: variables, embedding dim at vertex:"; nvars(RN); nvars(RN) - size(std(simplify(jet(norid, 1), 2)));
+"fibre over vertex dim:"; dim(std(norid + maxideal(1)));
+quit;

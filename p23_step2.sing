@@ -1,0 +1,28 @@
+LIB "primdec.lib";
+ring r = 0, (z1,z2,z3,z4,z5,z6,z7,z8), wp(1,2,2,3,3,3,4,4);
+execute(read("rel_p23_D12.sing"));
+execute(read("phi_p23.sing"));
+int t = timer;
+ideal sI = std(I);
+list LZ = minAssGTZ(I + PHI);
+ideal Jsing = I + minor(jacob(I), 3);
+ideal sJ = std(Jsing);
+"dim Sing(Spec B):"; dim(sJ);
+list LS = minAssGTZ(Jsing);
+"components of Sing (dims):"; int i; int j;
+for (i = 1; i <= size(LS); i++) { dim(std(LS[i])); }
+ideal Edge = I + ideal(3*z3 - z1^2, 27*z6 - z1^3);
+list LE = minAssGTZ(Edge);
+"preimage E_Delta of the cuspidal edge: number of components, dims:"; size(LE);
+for (i = 1; i <= size(LE); i++) { dim(std(LE[i])); }
+proc same(ideal A, ideal B) { return((size(reduce(A, std(B))) == 0) && (size(reduce(B, std(A))) == 0)); }
+"Sing component i equals Z component j / edge component k:";
+for (i = 1; i <= size(LS); i++) {
+  for (j = 1; j <= size(LZ); j++) { if (same(LS[i], LZ[j])) { " Sing", i, "= Z component", j; } }
+  for (j = 1; j <= size(LE); j++) { if (same(LS[i], LE[j])) { " Sing", i, "= edge component", j; } }
+}
+for (j = 1; j <= size(LZ); j++) { for (i = 1; i <= size(LE); i++) { if (same(LZ[j], LE[i])) { " Z component", j, "= edge component", i; } } }
+"generators of the Z components (reduced):";
+for (j = 1; j <= size(LZ); j++) { "Z component", j; print(simplify(std(LZ[j]),1)); }
+"elapsed:"; timer - t;
+quit;
